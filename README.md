@@ -1,7 +1,7 @@
 # **🛡️ Responsible AI Series**
 
 
-<img width="1200" height="630" alt="responsible_ai_series_cover" src="https://github.com/user-attachments/assets/d539680c-f8c8-49aa-888b-a8701e10be99" />
+<img width="1200" height="630" alt="responsible_ai_cover_v2" src="https://github.com/user-attachments/assets/0194c4a5-05b9-4380-afc9-65f70112fbc3" />
 
 ## This repository is part of my Responsible AI learning journey.
 
@@ -18,6 +18,8 @@ Here, I explore how to build AI systems that are not only powerful, but also sec
 - ⚖️ Bias detection pipeline
 
 - 🏥 HIPAA-aware healthcare AI architecture
+
+- NIST RMF AI & GDPR
 
 ----
 
